@@ -11,6 +11,9 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/EihabKK/threat-hunting-scenario-tor-)**
 
+## 🧪 Home Lab Project
+- [Cybersecurity Home Lab](https://github.com/EihabKK/Cybersecurity-Home-Lab)
+
 <hr/>
 
 ## 🤳 Connect With Me
